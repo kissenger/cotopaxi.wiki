@@ -5,5 +5,5 @@ For long paths (>1000 points) there are a number of issues that prohibit the cal
 * The summation of the elevation errors introduced by the DEM approach limits useability of the calculated elevation statistcis
 * Management of the large number of elevation points becomes challenging, particularly when plotting in charts (not insurmountable, but introduces additional calculation overhead for the browser)
 Ultimately it comes down to this: elevation data is expensive to calculate and for long paths the accumulated errors limit the value of the data.
-## What if elevation data along my long routes is important to me
+## What if elevation data along my long routes is important to me?
 We can discuss alternative solutions if this becomes a problem; just raise a feature request.  But in development this approach seems the best.  If its really important now, and a new route can be created over local portions of the longer route, and elevations will be available for this.
