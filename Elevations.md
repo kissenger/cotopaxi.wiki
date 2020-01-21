@@ -8,7 +8,32 @@ The best way to measure elevation with a recreational device is to use barometri
 However, Trailscape today only supports route planning rather than activity tracking, and use of barometric pressure derived elevations is therefore not applicable.
 
 ### Digital Elevation Models
-The third way to get elevation data is to use a Digital ELevation Model - essentially a means to derive an elevation at a given set of coordinates from publically available mapping tiles.  Although this approach is free, it still has some limitations - 1) it depends on the accuracy of the GPS positions; if the coordinates are horizontally out then the returns altitude will also not be accurate 2) the spatial accuracy of the DEM models is limited - the dataset used by Trailscape gives a single elevation values for a 30m x 30m square, and for regions of high gradients this can lead to errors 3) the DEM models can suffer from 'artifacts' depending on the way that the data has been collected - for example radar data can be affected by trees and clouds.
+The third way to get elevation data is to use a Digital ELevation Model - essentially a means to derive an elevation at a given set of coordinates from publically available mapping tiles.  Although this approach is free, it still has some limitations - 1) it depends on the accuracy of the GPS positions; if the coordinates are horizontally out then the returns altitude will also not be accurate 2) the spatial accuracy of the DEM models is limited - the dataset used by Trailscape gives a single elevation values for a 30m x 30m square, and for regions of high gradients this can lead to errors 3) the DEM models can suffer from 'artifacts' depending on the way that the data has been collected - for example radar data can be affected by trees and clouds.<br>
+
+<table>
+  <tr>
+    <th>Service</th>
+    <th>Elevation source</th>
+    <th>Useage notes</th>
+  </tr>
+  <tr>
+    <th>[https://blog.racemap.com/tag/elevation-service/](https://blog.racemap.com/tag/elevation-service/)</th>
+    <th>[Mapzen](https://github.com/tilezen/joerd/tree/master/docs)</th> tiles, varying accuracy depending on country - seems to be a compilation of data from variety of open source data sources.
+  <th>Max request size limited to 10,000 points (POST request), but limits on requests/sec</th>
+  <tr>
+    <th>Google Maps</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>Mapbox</th>
+    <th></th>
+  </tr>
+  <tr>
+    <th>Runalyze</th>
+    <th></th>
+  </tr>
+</table>
+
 
 ### How do Other Platforms Derive Their Elevation Data?
 Interestingly there are a variety of methods that I have come across while researching this topic.
@@ -35,6 +60,8 @@ Interestingly there are a variety of methods that I have come across while resea
   </tr>
 </table>
 
+
+
 ## Trailscape Elevation Algorithm (upsAndDowns_v1)
 ### Source data
 ### Interpolation
@@ -51,7 +78,7 @@ Where a route is created in the trailscape map, elevations are calculated up to 
 From the discussion in the paragraphs above, we see that elevations derived from Digital Elevation Models are noisy.  They are the next best solution if barometric pressure data is not available, but should only be used as a guide.
 For long paths (>1000 points) there are a number of issues that prohibit the calculation of elevations:
 * Calculation time becomes very long (this may improve as algorithm improves)
-* The summation of the elevation errors introduced by the DEM approach limits useability of the calculated elevation statistcis
+* The summation of the elevation errors introduced by the DEM approach limits useability of the calculated elevation statistics
 * Management of the large number of elevation points becomes challenging, particularly when plotting in charts (not insurmountable, but introduces additional calculation overhead for the browser)
 Ultimately it comes down to this: elevation data is expensive to calculate and for long paths the accumulated errors limit the value of the data.
 ## What if elevation data along my long routes is important to me?
