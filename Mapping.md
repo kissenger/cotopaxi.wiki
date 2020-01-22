@@ -1,0 +1,2 @@
+## Mapping API
+Trialscape uses MapBox as its primary mapping tool.  The main reason to chose Mapbox over google is that in my experience it tends to providetrail runners a more rich experience in terms of displaying smaller trails and paths than can be seen in google maps.  The down-side is that Mapbox routing api seems to struggle more with path connectivity, and sometimes to get where you want to go, you have to turn off routing (eg snap to road)
