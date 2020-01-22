@@ -1,8 +1,11 @@
 ## What is a Route and a Trail
+
 ### Routes
 A route is a collection of points defining the path the user intends to take for a future activity.  It may contain elevations, but will not contain activity recorded parameters such as cadence, heart-rate etc.  If you import an activity as a route (ie, you launch "Import Route" but select a track file) all user data will be discarded and the remaining data treated as a route, including categorisation as a 'long' route, elevations logic and simplification, all of which are described further in this page.
+
 ###Tracks
 A track is a collection of points accompanied by recorded parameters describing a users activity. When a track is imported it is important that no user data is lost, so there is no simplification and no stripping of elevations.  However, it is not the purpose of Trailscape to store users original data, so although you can export your files in both .gpx and .fit (in the future) format, it is likely that the output will differ from the original and this includes possible loss of parameters not integral to the Trailscape experience.
+
 ###Paths
 Paths is the term used by Trailscape to describe both routes and tracks.
 
