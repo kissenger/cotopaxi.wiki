@@ -1,3 +1,5 @@
+This article describes the how to obtain elevation data 
+
 ## Sources and accuracy of elevation data
 ### GPS
 Vertical accuracy of GPS data is generally considered to be 3 times the horizontal accuracy, and [Garmin](https://support.garmin.com/en-GB/?faq=aZc8RezeAb9LjCDpJplTY7) quote the horizontal accuracy to be "5 to 10 meters (16 to 33 feet) under normal conditions", so we might expect vertical GPS accuracy to be within around 15 to 30m.  However occasionally the user might expect to see [values way outside of reality](http://gpsinformation.net/main/altitude.htm). [Garmin](https://support.garmin.com/en-GB/?faq=QPc5x3ZFUv1QyoxITW2vZ6) themselves state that gps elevation data can be off from map elevations by +/- 400 ft." and to  "Use these values with caution when navigating."<br>
